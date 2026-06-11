@@ -1,0 +1,14 @@
+[
+  {
+    "filename": "BIG FILE 12 GANTE.xlsx",
+    "uploaded_at": "2026-06-11T14:20:13",
+    "rows": 34281,
+    "total_skus": 34281,
+    "total_qty": 164251.0,
+    "total_amount": 17451170.71,
+    "avg_mrp": 476.89,
+    "negative_stock": 237,
+    "top_division": "IMPORTED",
+    "avg_margin_pct": 64.0
+  }
+]
